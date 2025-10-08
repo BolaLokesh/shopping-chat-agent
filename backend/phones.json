@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "OnePlus 12R",
+    "brand": "OnePlus",
+    "price": 39999,
+    "camera": "50MP Sony IMX890",
+    "battery": "5500mAh, 100W Fast Charging",
+    "display": "6.78\" AMOLED 120Hz",
+    "chipset": "Snapdragon 8 Gen 2",
+    "os": "Android 14",
+    "cameraScore": 9,
+    "batteryScore": 8,
+    "performanceScore": 9
+  },
+  {
+    "id": 2,
+    "name": "Google Pixel 8a",
+    "brand": "Google",
+    "price": 34999,
+    "camera": "64MP + 13MP Dual",
+    "battery": "4492mAh, 18W Fast Charging",
+    "display": "6.1\" OLED 120Hz",
+    "chipset": "Tensor G3",
+    "os": "Android 14",
+    "cameraScore": 10,
+    "batteryScore": 7,
+    "performanceScore": 8
+  },
+  {
+    "id": 3,
+    "name": "Redmi Note 13 Pro+",
+    "brand": "Xiaomi",
+    "price": 25999,
+    "camera": "200MP Samsung HP3",
+    "battery": "5000mAh, 120W Charging",
+    "display": "6.67\" AMOLED 120Hz",
+    "chipset": "Dimensity 7200-Ultra",
+    "os": "Android 14",
+    "cameraScore": 9,
+    "batteryScore": 9,
+    "performanceScore": 8
+  }
+]
